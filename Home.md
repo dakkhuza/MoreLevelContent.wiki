@@ -18,7 +18,7 @@ More Level Content is a mod for Barotrauma that adds more content to the levels 
 - Hidden in-level outposts containing events
 - Variations of beacon stations: Beacon construction and Relay station
 - Integration with Dynamic Europa
-- Fully extendable by XML mods
+- Fully extendable by other XML mods
 - Horrors
 - And more!
 
