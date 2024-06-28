@@ -1,4 +1,4 @@
-All content added by More Level Content is fully extendable by other xml mods.
+All content added by More Level Content is fully extendable by other xml mods. This guide is currently WIP but you should be able to get most of the way there with it and by reading the files. If you have any questions feel free to ping me (_dak) on either the official barotrauma server or the MLC server.
 
 ### Pirate Bases
 
