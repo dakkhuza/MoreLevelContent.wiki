@@ -27,6 +27,6 @@ More Level Content is a mod for Barotrauma that adds more content to the levels 
 </p>
 
 ### Links
-- [Installing]()
+- [Installing](https://github.com/dakkhuza/MoreLevelContent/wiki/Installing)
 - [Mod Integrations]()
 - [Modding guide for More Level Content]()
