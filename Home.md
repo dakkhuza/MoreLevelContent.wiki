@@ -12,7 +12,7 @@ More Level Content is a mod for Barotrauma that adds more content to the levels 
   <img width="640" height="227" src="https://raw.githubusercontent.com/dakkhuza/MoreLevelContent/main/Images/hero_pirate_bump_0.png">
 </p>
 
-### Features:
+### Features
 - Pirate bases that attack the player
 - Randomly appearing distress beacons
 - Hidden in-level outposts containing events
