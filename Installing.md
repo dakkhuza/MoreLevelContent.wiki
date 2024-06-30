@@ -1,4 +1,6 @@
-Installing More Level Content requires a few extra steps that normal barotrauma mods don't require
+Installing More Level Content requires a few extra steps that normal barotrauma mods don't require.
+
+### IN MULTIPLAYER **ALL** PLAYERS MUST FOLLOW THE CLIENT INSTALL, OTHERWISE THEY WILL GET KICKED FROM THE GAME
 
 ## CLIENT INSTALL
 
