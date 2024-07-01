@@ -30,4 +30,4 @@ If you are using the in-game hosting menu for the server select "Lua for Barotra
 
 ## DEDICATED SERVER INSTALL
 
-See the [CS for Barotrauma Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=2795927223) for information on how to set it up on a dedicated server.
+See the [CS for Barotrauma Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=2795927223) for information on how to set up CS mods on a dedicated server.
