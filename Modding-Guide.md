@@ -143,8 +143,9 @@ This action will teleport the targeted character to: A random point inside a rui
 
 (If there is interest, I can add the option to choose one of these as the primary target)
 
-### Alter Map Feature (DO NOT USE, WILL CAUSE DE-SYNC IN MULTIPLAYER)
+### Alter Map Feature 
 
+(DO NOT USE, WILL CAUSE DE-SYNC IN MULTIPLAYER)
 ```
 <AlterMapFeatureAction mapfeatureidentifier="identifier_to_chance_to"/>
 ```
