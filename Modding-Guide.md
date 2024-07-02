@@ -119,3 +119,36 @@ Break down of the `Events` element and properties
 `identifier` - The identifier of the scripted event you want to happen here.
 `commonness` - How likely this event is to be chosen
 `probability` - The probability this event will activate if it is chosen, 0.5 = 50% of the time, 1 = 100% of the time.
+
+*** 
+
+## Custom scripted event actions
+
+More Level Content adds in some custom event actions for interacting with map features
+
+### Reveal Map Feature
+```
+<RevealMapFeatureAction mapfeatureidentifier="feature_identifier" />
+```
+
+This action reveals a nearby map feature that matches the `mapfeatureidentifier` given and then displays a popup notifying the players that the feature was revealed.
+
+### Teleport Character
+
+```
+<TeleportCharacterAction TargetTag="tag" />
+```
+
+This action will teleport the targeted character to: A random point inside a ruin, if there is no ruin it will choose a random point in a wreck, if there is no wreck it will choose a random point in an abyss cave, if all else fails it will choose a random point on the main or side path.
+
+(If there is interest, I can add the option to choose one of these as the primary target)
+
+### Alter Map Feature (DO NOT USE, WILL CAUSE DE-SYNC IN MULTIPLAYER)
+
+```
+<AlterMapFeatureAction mapfeatureidentifier="identifier_to_chance_to"/>
+```
+
+This action will change the current map feature to the feature specified by `mapfeatureidentifier`.
+
+This is NOT synced in multiplayer and WILL cause de-sync and kicks. I didn't finish the syncing on this action because I ended up not needing it but if there is interest in this feature by other modders I'll finish it up.
