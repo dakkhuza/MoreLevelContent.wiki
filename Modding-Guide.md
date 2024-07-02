@@ -2,7 +2,7 @@ All content added by More Level Content is fully extendable by other xml mods.
 
 This guide is currently WIP but you should be able to get most of the way there with it and by reading the files. If you have any questions feel free to ping me (_dak) on either the official barotrauma server or the MLC server.
 
-### Pirate Bases
+## Pirate Bases
 
 See [this file](https://github.com/dakkhuza/MoreLevelContent/blob/main/Mod%20Files/Pirate/PirateOutposts.xml) for an example.
 
@@ -45,7 +45,7 @@ See [this file](https://github.com/dakkhuza/MoreLevelContent/blob/main/Mod%20Fil
 
 ***
 
-### Construction Sites
+## Construction Sites
 
 - Create a new submarine
 - Ensure there is some container capable of holding crates tagged with `dropoff`
@@ -246,7 +246,7 @@ This will apply the specified tag to devices with the given identifier, you can 
 
 ***
  
-### Map Features
+## Map Features
 
 Map Features are unique points of interest that are spawned on certain campaign levels.
 
