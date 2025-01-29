@@ -1,3 +1,18 @@
+# Pirate Base
+- Randomly spawn on map generation 
+- They are most common in the middle biome
+- The pirates and the outposts scale with level difficulty
+- Can be mistaken for a thalamus on sonar but is much more deadly
+- Can spawn on roofs
+- Killing the captain or most of the crew will destroy the outpost
+- On subsequent visits to the level, the outpost will remain destroyed and may have local fauna move into it
+
+# Map Features
+- Small mini-outposts that appear randomly on levels
+- Some appear on the map (waystations) and others are hidden until revealed by visiting or by an event
+- They can be found by following sonar pings, they look similar to abyss creature yells but are faint blue in color and occur every few seconds
+- Map features will typically have small trading posts or random events
+
 # Beacon Construction Sites
 Step 1 - Buy or craft the requested supplies, these are crates that are called "Beacon Electrical Supplies", "Beacon Utility Supplies" or "Beacon Structural Supplies".
 Crafting Supplies
@@ -50,3 +65,12 @@ If you're unsure how to wire, here's the [official barotrauma wiki guide to wiri
 - Deal with whatever is on board
 - (Optional) Escort the ship to the end of the level to claim salvage
 (NOTE: Salvage is currently bugged and doesn't work! This will be fixed in the future)
+
+# Thalamus Caves
+- Like a regular thalamus, find the brain (typically at the far back of the cave) and break it to kill the cave
+- The entrance is typically filled with ballast flora spores, so watch your ballast if you get pulled into the mouth!
+- Teeth walls will cause lacerations and bleeding
+- Strong currents will push you around as the thalamus inhales and exhales
+- Mini-flesh spikes will poke divers that get too close 
+- Stomach acid vents will cause acid burns if you get too close
+- Be careful of paralysis, it can be very deadly with the strong currents and teeth walls!
